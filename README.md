@@ -59,10 +59,6 @@ bash install.sh
 ```
 
 Without git:
-No reboot needed, so it should also work from a live USB. Handy if you're still
-on Windows and want to check your sound first. Changes on a live USB are usually
-gone after shutdown.
-
 1. On this page click **Code → Download ZIP** and extract it.
 2. Open a terminal inside the extracted folder.
 3. Run it as your normal user, **without sudo**:
@@ -73,6 +69,10 @@ bash install.sh
 
 That's it. It starts right away and again every time you log in.
 If you already had a service with the same name, it gets backed up first.
+
+No reboot needed, so it should also work from a live USB. Handy if you're still
+on Windows and want to check your sound first. Changes on a live USB are usually
+gone after shutdown.
 
 ## Did it work?
 
