@@ -59,6 +59,9 @@ bash install.sh
 ```
 
 Without git:
+No reboot needed, so it should also work from a live USB. Handy if you're still
+on Windows and want to check your sound first. Changes on a live USB are usually
+gone after shutdown.
 
 1. On this page click **Code → Download ZIP** and extract it.
 2. Open a terminal inside the extracted folder.
