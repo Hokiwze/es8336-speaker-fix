@@ -158,6 +158,7 @@ LC_ALL=C pactl list cards
 journalctl --user -u es8336-speakers.service -b --no-pager
 ```
 Have a quick look first and remove anything personal.
+Built with help from Claude.
 
 ## License
 
