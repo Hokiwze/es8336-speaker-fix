@@ -7,6 +7,38 @@ script might save you a few hours.
 It runs quietly in the background, keeps the ES8336 mixer switches on, and picks
 the Speaker or Headphones profile for you.
 
+## Want to test it? Go ahead!
+
+So far this has only been tested on one laptop (Intel, Axioo HYPE 1, CachyOS),
+so reports from other machines really help. It doesn't matter whether it works
+or not, both are useful.
+
+**Things worth checking:**
+- Sound from the speakers (browser, video, music)
+- Headphones or headset: plug in, then unplug
+- Built-in mic and headset mic
+- After a full shutdown and power on
+- After suspend and resume
+
+**AMD laptops** are unknown territory. The installer may stop if it doesn't
+recognize your sound card. That's expected, and I'd still love to see your
+details.
+
+**When you open an Issue, please include:**
+- Laptop model and CPU
+- Distro and version
+- What worked and what didn't
+- The output of:
+
+```sh
+cat /proc/asound/cards
+LC_ALL=C pactl list cards
+journalctl --user -u es8336-speakers.service -b --no-pager
+```
+
+Please remove anything personal before posting. If it causes trouble, just run
+`bash uninstall.sh`.
+
 ## Is this your problem?
 
 Check before installing. These commands don't change any settings.
